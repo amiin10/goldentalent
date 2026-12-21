@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoldenTalent | روغن موتور گلدن تلنت</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#e9b950;
+  --lightgold:#ffdf8c;
+  --dark:#101113;
+  --gray:#74777d;
+  --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{
+  font-family:Vazirmatn,Tahoma,sans-serif;
+  background:#f6f6f5;
+  color:#191a1d;
+}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.container{width:min(1180px,89%);margin:auto}
+svg{display:block}
+.icon{
+  width:22px;height:22px;
+  fill:none;stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:#101113f5;
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid #ffffff12;
+}
+.navbar{
+  height:83px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  color:white;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  direction:ltr;
+}
+.brand-logo{width:62px;height:45px;color:white}
+.brand-name{
+  font-family:Arial,sans-serif;
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+.brand-name span{color:var(--gold)}
+.brand-caption{
+  font:9px Arial;
+  letter-spacing:3px;
+  color:#a9a9a9;
+  margin-top:5px;
+}
+nav{display:flex;gap:34px;align-items:center}
+nav a{
+  color:#c6c6c6;
+  font-size:14px;
+  transition:.25s;
+  position:relative;
+}
+nav a:hover,nav a.active{color:var(--gold)}
+nav a.active:after{
+  content:"";position:absolute;bottom:-12px;
+  height:2px;background:var(--gold);
+  right:0;left:0;
+}
+.header-contact{
+  display:flex;align-items:center;gap:9px;
+  border:1px solid #b89247;
+  padding:10px 19px;
+  border-radius:8px;
+  color:var(--gold);
+  font-size:14px;
+  transition:.3s;
+}
+.header-contact:hover{
+  background:var(--gold);
+  color:#111;
+}
+.menu-button{
+  display:none;border:0;
+  background:none;color:white;
+}
+.hero{
+  background:
+    radial-gradient(ellipse at 27% 52%,#61472855,transparent 41%),
+    linear-gradient(115deg,#101113,#18191b 45%,#101113);
+  color:white;
+  position:relative;
+  overflow:hidden;
+  min-height:645px;
+}
+.hero:before{
+  content:"";
+  position:absolute;inset:0;
+  background:repeating-linear-gradient(
+    125deg,transparent 0 105px,#ffffff03 106px 107px
+  );
+}
+.hero-content{
+  min-height:645px;
+  display:grid;
+  grid-template-columns:1fr 1.05fr;
+  align-items:center;
+  position:relative;
+  gap:25px;
+}
+.hero-text{position:relative;z-index:3;padding:65px 0}
+.eyebrow{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:14px;
+  color:var(--gold);
+  font-weight:500;
+  margin-bottom:20px;
+}
+.eyebrow:before{
+  content:"";height:2px;
+  width:38px;background:var(--gold);
+}
+h1{
+  font-size:clamp(43px,5vw,72px);
+  line-height:1.5;
+  letter-spacing:-2.5px;
+  font-weight:900;
+}
+h1 span{
+  color:var(--gold);
+  background:linear-gradient(90deg,#bd8934,#ffe39c,#d8a445);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero-description{
+  color:#b8b9bb;
+  font-size:17px;
+  line-height:2.2;
+  max-width:470px;
+  margin:20px 0 32px;
+  font-weight:300;
+}
+.actions{display:flex;gap:15px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  padding:15px 25px;
+  border-radius:8px;
+  font-weight:700;
+  font-size:15px;
+  border:1px solid transparent;
+  transition:.25s;
+}
+.btn-gold{
+  background:linear-gradient(115deg,#e2ad43,#f3cd77);
+  color:#171717;
+}
+.btn-gold:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 28px #deb14c35;
+}
+.btn-outline{
+  color:white;
+  border-color:#ffffff40;
+  background:#ffffff03;
+}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-art{
+  height:580px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  direction:ltr;
+}
+.hero-art:before{
+  content:"";
+  width:440px;height:440px;
+  border-radius:50%;
+  position:absolute;
+  background:radial-gradient(circle,#e4a84820,transparent 70%);
+  border:1px solid #e4a84818;
+  box-shadow:0 0 0 45px #e4a84805,0 0 0 95px #e4a84803;
+}
+.hero-art:after{
+  content:"";
+  width:95%;height:65px;
+  background:radial-gradient(ellipse,#000 5%,#0008 40%,transparent 70%);
+  position:absolute;bottom:30px;
+}
+.hero-bottle{
+  position:relative;
+  z-index:3;
+  width:82%;
+  max-width:425px;
+  filter:drop-shadow(12px 20px 25px #0009);
+  transform:rotate(-6deg);
+}
+.hero-bottle svg{width:100%}
+.speed-lines{
+  position:absolute;
+  width:150%;
+  height:100%;
+  left:-30%;
+  top:0;
+}
+.art-word{
+  position:absolute;
+  font:italic 900 255px Arial;
+  color:transparent;
+  -webkit-text-stroke:1px #ffffff0b;
+  letter-spacing:-30px;
+  user-select:none;
+}
+.hero-grade{
+  position:absolute;z-index:4;
+  bottom:82px;left:5px;
+  border-left:2px solid var(--gold);
+  padding:2px 15px;
+  color:#a6a6a6;
+  font:11px Arial;
+  letter-spacing:2px;
+}
+.hero-grade strong{
+  font-size:26px;
+  color:white;display:block;
+  margin-top:7px;
+  letter-spacing:0;
+}
+.slider-controls{
+  display:flex;align-items:center;
+  gap:13px;
+  margin-top:47px;
+  direction:ltr;
+  justify-content:flex-end;
+}
+.slider-dot{
+  height:4px;
+  width:22px;
+  border:none;
+  background:#ffffff33;
+  border-radius:5px;
+  transition:.3s;
+}
+.slider-dot.selected{width:43px;background:var(--gold)}
+.slide-num{
+  font-family:Arial;
+  font-size:13px;color:#888;
+}
+.slide-num b{color:var(--gold);font-size:17px}
+.quick-links{
+  background:#1a1b1e;
+  color:white;
+  border-top:1px solid #ffffff0b;
+}
+.quick-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:29px 0;
+}
+.quick-item{
+  display:flex;align-items:center;
+  gap:19px;
+  justify-content:center;
+  border-left:1px solid #ffffff1c;
+}
+.quick-item:last-child{border:0}
+.quick-item>.icon{width:36px;height:36px;color:var(--gold)}
+.quick-item h3{font-size:16px;font-weight:600}
+.quick-item p{color:#96979b;font-size:12px;margin-top:5px}
+.quick-item:hover h3{color:var(--gold)}
+section.content{padding:92px 0}
+.section-top{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:35px;
+}
+.section-label{
+  font:700 12px Arial;
+  color:#ab7d27;
+  letter-spacing:3px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-bottom:10px;
+}
+.section-label:before{
+  content:"";width:30px;height:2px;background:#c59a45;
+}
+h2{font-size:35px;font-weight:900;letter-spacing:-1px}
+.section-desc{
+  color:var(--gray);font-size:15px;
+  line-height:2;margin-top:10px;
+}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{
+  border:1px solid #ddd;
+  padding:10px 19px;
+  background:transparent;
+  color:#666;
+  border-radius:7px;
+  font-size:14px;
+}
+.filter.active{
+  background:#17181b;
+  color:var(--gold);
+  border-color:#17181b;
+}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.product-card{
+  border:1px solid #e6e6e6;
+  border-radius:15px;
+  background:white;
+  overflow:hidden;
+  transition:.3s;
+}
+.product-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 40px #0000000d;
+  border-color:#d8b66f;
+}
+.product-image{
+  position:relative;
+  height:295px;
+  background:radial-gradient(ellipse at center,#fff,#eeeef0);
+  display:flex;justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+.product-image:before{
+  content:"GT";
+  position:absolute;
+  font:italic 900 165px Arial;
+  color:#00000004;
+}
+.product-image svg,.product-image img{
+  position:relative;width:205px;
+  max-height:260px;object-fit:contain;
+  filter:drop-shadow(4px 10px 8px #0002);
+  transition:.4s;
+}
+.product-card:hover .product-image svg,
+.product-card:hover .product-image img{
+  transform:scale(1.06);
+}
+.product-tag{
+  position:absolute;right:17px;top:17px;
+  background:white;
+  color:#555;
+  font-size:11px;
+  padding:6px 12px;
+  border-radius:6px;
+  z-index:2;
+}
+.product-info{padding:22px}
+.product-info h3{font-size:19px;font-weight:800}
+.product-en{
+  direction:ltr;
+  text-align:right;
+  font:700 13px Arial;
+  color:#a37a2d;
+  margin:8px 0 17px;
+}
+.specs{
+  display:flex;gap:8px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+.specs span{
+  padding:6px 11px;
+  border-radius:5px;
+  background:#f3f3f3;
+  color:#656565;
+  font-size:12px;
+}
+.details-btn{
+  padding-top:16px;
+  display:flex;align-items:center;
+  justify-content:space-between;
+  border:0;border-top:1px solid #eee;
+  width:100%;background:none;
+  font-weight:700;font-size:14px;
+}
+.details-btn .icon{color:#b4842d;width:19px}
+.details-btn:hover{color:#ac7b21}
+.dealers{
+  background:#151619;
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.dealers .section-label{color:var(--gold)}
+.dealers .section-desc{color:#aaa}
+.dealer-search{
+  display:flex;
+  gap:14px;
+  margin:30px 0;
+}
+.dealer-search select,.dealer-search input{
+  border:1px solid #ffffff20;
+  background:#222326;
+  color:white;
+  padding:15px 19px;
+  border-radius:8px;
+  outline:none;
+  min-width:0;
+}
+.dealer-search select{width:240px}
+.dealer-search input{flex:1}
+.dealer-search input:focus,
+.dealer-search select:focus{border-color:var(--gold)}
+.dealer-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.dealer-card{
+  border:1px solid #ffffff16;
+  border-radius:12px;
+  padding:24px;
+  background:#ffffff04;
+}
+.dealer-card .location{
+  display:flex;gap:8px;align-items:center;
+  color:var(--gold);font-size:13px;
+}
+.dealer-card h3{margin:16px 0 10px;font-size:18px}
+.dealer-card p{color:#aaa;font-size:14px;line-height:2}
+.dealer-phone{
+  margin-top:20px;
+  padding-top:15px;
+  border-top:1px solid #ffffff12;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#ddd;
+  font-size:14px;
+}
+.dealer-phone .icon{width:18px;color:var(--gold)}
+.sample-note{
+  font-size:12px;
+  color:#929292;
+  margin-top:20px;
+}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:stretch;
+}
+.contact-list{
+  display:grid;
+  gap:24px;
+  margin-top:32px;
+}
+.contact-item{display:flex;gap:16px;align-items:center}
+.contact-icon{
+  width:50px;height:50px;
+  background:#eee5d3;
+  border-radius:12px;
+  display:grid;place-items:center;
+  color:#a57924;flex-shrink:0;
+}
+.contact-item h4{font-size:15px;margin-bottom:5px}
+.contact-item p{font-size:14px;color:#777;line-height:1.9}
+.map-placeholder{
+  position:relative;
+  min-height:330px;
+  background-color:#e1e4e2;
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  background-image:
+    linear-gradient(35deg,transparent 46%,#fff9 47% 51%,transparent 52%),
+    linear-gradient(115deg,transparent 46%,#fff9 47% 51%,transparent 52%);
+  background-size:120px 125px,170px 170px;
+}
+.map-box{
+  background:white;
+  padding:26px 35px;
+  box-shadow:0 10px 30px #0001;
+  border-radius:13px;
+  text-align:center;
+}
+.map-box .icon{
+  width:50px;height:50px;
+  color:#bc8c34;
+  margin:0 auto 10px;
+}
+.map-box p{color:#888;font-size:13px;margin-top:8px}
+footer{
+  background:#101113;
+  color:white;
+  padding:46px 0 25px;
+}
+.footer-top{
+  display:flex;justify-content:space-between;
+  align-items:center;gap:35px;
+  padding-bottom:30px;
+  border-bottom:1px solid #ffffff15;
+}
+.footer-links{display:flex;gap:24px;color:#aaa;font-size:14px}
+.footer-links a:hover{color:var(--gold)}
+.copyright{
+  display:flex;justify-content:space-between;
+  gap:15px;color:#858585;font-size:12px;
+  padding-top:25px;
+}
+dialog{
+  margin:auto;
+  border:0;border-radius:18px;
+  width:min(500px,90%);
+  max-height:90vh;
+  padding:30px;
+  color:#191919;
+}
+dialog::backdrop{
+  background:#0009;
+  backdrop-filter:blur(5px);
+}
+.close-modal{
+  position:absolute;left:16px;top:16px;
+  background:#eee;
+  border:0;border-radius:50%;
+  width:35px;height:35px;font-size:22px;
+  z-index:2;
+}
+.modal-image{
+  display:flex;justify-content:center;
+  height:220px;margin-bottom:16px;
+}
+.modal-image svg,.modal-image img{
+  max-width:100%;max-height:100%;object-fit:contain;
+}
+.modal-spec{
+  display:flex;justify-content:space-between;
+  padding:13px 0;border-bottom:1px solid #eee;
+  font-size:14px;
+}
+.modal-spec span{color:#777}
+dialog .btn{margin-top:20px;width:100%}
+@media(max-width:950px){
+  nav{gap:18px}
+  .header-contact{display:none}
+  .hero-content{grid-template-columns:1fr 1fr}
+  .hero-art{height:490px}
+  .hero-art:before{width:330px;height:330px}
+  .product-grid,.dealer-grid{grid-template-columns:repeat(2,1fr)}
+  .quick-item{gap:12px}
+  .quick-item h3{font-size:14px}
+  .quick-item p{font-size:11px}
+  .section-top{align-items:start;flex-direction:column}
+}
+@media(max-width:700px){
+  .navbar{height:70px}
+  .menu-button{display:block}
+  nav{
+    display:none;
+    position:absolute;
+    top:70px;right:0;left:0;
+    background:#17181b;
+    padding:25px;
+    flex-direction:column;
+    align-items:start;
+    gap:24px;
+  }
+  nav.open{display:flex}
+  .brand-logo{width:51px}
+  .brand-name{font-size:21px}
+  .hero-content{
+    grid-template-columns:1fr;
+    gap:0;
+  }
+  .hero-text{padding:55px 0 5px}
+  h1{font-size:43px;letter-spacing:-1px}
+  .hero-description{font-size:15px;margin:15px 0 24px}
+  .eyebrow{font-size:12px}
+  .btn{padding:13px 16px;font-size:13px;gap:8px}
+  .slider-controls{margin-top:26px}
+  .hero-art{height:390px}
+  .hero-art:before{width:280px;height:280px}
+  .art-word{font-size:170px}
+  .hero-bottle{max-width:280px}
+  .hero-grade{bottom:45px;left:0}
+  .hero-grade strong{font-size:20px}
+  .quick-grid{grid-template-columns:1fr;padding:9px 0}
+  .quick-item{
+    justify-content:flex-start;
+    border-left:0;
+    padding:17px 12px;
+    border-bottom:1px solid #ffffff15;
+  }
+  .quick-item>.icon{width:29px;height:29px}
+  section.content{padding:60px 0}
+  h2{font-size:28px}
+  .product-grid,.dealer-grid,.contact-grid{grid-template-columns:1fr}
+  .filters{gap:6px}
+  .filter{font-size:12px;padding:9px 13px}
+  .dealer-search{flex-direction:column}
+  .dealer-search select{width:100%}
+  .contact-grid{gap:32px}
+  .footer-top,.copyright{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .footer-links{flex-wrap:wrap;gap:16px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<!-- لوگوی برداری و آیکون‌ها -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     style="position:absolute;width:0;height:0;overflow:hidden">
+
+<symbol id="gt-logo" viewBox="0 0 546 378">
+  <path fill="currentColor" d="
+  M0 0 H150
+  C77 42 23 112 23 190
+  C23 297 140 334 282 239
+  L292 193 V175 H165 L175 160 H292 V143 H185
+  L195 129 H292 V111 H204 L214 95 H292 V13
+  C235 -17 146 31 95 90
+  C24 173 58 255 137 255
+  C184 255 232 228 278 191
+  H164 L175 174 H292
+  V111 H546 L536 129 H292 V143 H526
+  L516 160 H292 V174 H506 L496 191
+  H400 L360 377 H252 L266 311 H0 Z"
+  fill-rule="evenodd"/>
+</symbol>
+
+<symbol id="pin" viewBox="0 0 24 24">
+  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0"/>
+  <circle cx="12" cy="10" r="3"/>
+</symbol>
+
+<symbol id="phone" viewBox="0 0 24 24">
+  <path d="M5 3h4l2 5-3 2c2 4 4 6 7 7l2-3 5 2v4c0 2-3 3-6 2C9 20 4 15 2 8 1 5 3 3 5 3Z"/>
+</symbol>
+
+<symbol id="arrow" viewBox="0 0 24 24">
+  <path d="M20 12H4M11 5l-7 7 7 7"/>
+</symbol>
+
+<symbol id="oil" viewBox="0 0 24 24">
+  <path d="M12 2C9 7 4 12 4 15a8 8 0 0 0 16 0c0-3-5-8-8-13Z"/>
+  <path d="M8 15a4 4 0 0 0 4 4"/>
+</symbol>
+
+<symbol id="mail" viewBox="0 0 24 24">
+  <rect x="2" y="4" width="20" height="16" rx="3"/>
+  <path d="m3 6 9 7 9-7"/>
+</symbol>
+
+<symbol id="menu" viewBox="0 0 24 24">
+  <path d="M3 6h18M3 12h18M3 18h18"/>
+</symbol>
+
+<symbol id="clock" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="9"/>
+  <path d="M12 7v5l4 2"/>
+</symbol>
+
+</svg>
+
+<header>
+  <div class="container navbar">
+    <a class="brand" href="#home">
+      <svg class="brand-logo"><use href="#gt-logo"/></svg>
+      <div>
+        <div class="brand-name">Golden<span>Talent</span></div>
+        <div class="brand-caption">MOTOR OIL</div>
+      </div>
+    </a>
+
+    <nav id="nav">
+      <a href="#home" class="active">صفحه اصلی</a>
+      <a href="#products">محصولات</a>
+      <a href="#dealers">عاملان فروش</a>
+      <a href="#contact">ارتباط با ما</a>
+    </nav>
+
+    <a href="#contact" class="header-contact">
+      <svg class="icon"><use href="#phone"/></svg>
+      تماس با ما
+    </a>
+
+    <button class="menu-button" aria-label="منو"
+      onclick="document.getElementById('nav').classList.toggle('open')">
+      <svg class="icon"><use href="#menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+
+    <div class="hero-text">
+      <div class="eyebrow">روغن موتور گلدن تلنت</div>
+      <h1>
+        قدرت در حرکت
+        <br>
+        <span>طلایی در عملکرد</span>
+      </h1>
+
+      <p class="hero-description">
+        با خانواده روغن‌ موتورهای گلدن تلنت آشنا شوید.
+        مشخصات فنی محصولات را بررسی کنید و روغن مناسب
+        خودروی خود را بشناسید.
+      </p>
+
+      <div class="actions">
+        <a href="#products" class="btn btn-gold">
+          مشاهده محصولات
+          <svg class="icon"><use href="#arrow"/></svg>
+        </a>
+        <a href="#dealers" class="btn btn-outline">
+          <svg class="icon"><use href="#pin"/></svg>
+          یافتن عامل فروش
+        </a>
+      </div>
+
+      <div class="slider-controls">
+        <span class="slide-num">
+          <b id="currentSlide">01</b> / 03
+        </span>
+        <button aria-label="محصول اول" class="slider-dot selected"
+          onclick="showSlide(0)"></button>
+        <button aria-label="محصول دوم" class="slider-dot"
+          onclick="showSlide(1)"></button>
+        <button aria-label="محصول سوم" class="slider-dot"
+          onclick="showSlide(2)"></button>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-word">GT</div>
+
+      <svg class="speed-lines" viewBox="0 0 800 600">
+        <defs>
+          <linearGradient id="lineGold">
+            <stop stop-color="#bc812b" stop-opacity="0"/>
+            <stop offset=".55" stop-color="#ffcc70"/>
+            <stop offset="1" stop-color="#f2b745" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#lineGold)">
+          <path d="M-80 560 Q300 550 810 70" stroke-width="3"/>
+          <path d="M-80 530 Q300 520 810 45" opacity=".5"/>
+          <path d="M-80 580 Q300 570 810 90" opacity=".45"/>
+          <path d="M-80 510 Q300 500 810 20" opacity=".25"/>
+          <path d="M-80 545 Q300 535 810 56" stroke-width="12" opacity=".08"/>
+          <path d="M-80 610 Q300 600 810 120" opacity=".2"/>
+        </g>
+      </svg>
+
+      <div class="hero-bottle" id="heroBottle"></div>
+      <div class="hero-grade">
+        GOLDEN TALENT
+        <strong id="heroGrade">5W-30</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="quick-links">
+  <div class="container quick-grid">
+
+    <a href="#products" class="quick-item">
+      <svg class="icon"><use href="#oil"/></svg>
+      <div>
+        <h3>معرفی محصولات</h3>
+        <p>بررسی مشخصات فنی روغن‌ها</p>
+      </div>
+    </a>
+
+    <a href="#dealers" class="quick-item">
+      <svg class="icon"><use href="#pin"/></svg>
+      <div>
+        <h3>عاملان فروش</h3>
+        <p>پیدا کردن نزدیک‌ترین مرکز فروش</p>
+      </div>
+    </a>
+
+    <a href="#contact" class="quick-item">
+      <svg class="icon"><use href="#phone"/></svg>
+      <div>
+        <h3>ارتباط با گلدن تلنت</h3>
+        <p>اطلاعات تماس و آدرس شرکت</p>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<section class="content" id="products">
+  <div class="container">
+    <div class="section-top">
+
+      <div>
+        <div class="section-label">OUR PRODUCTS</div>
+        <h2>محصولات گلدن تلنت</h2>
+        <p class="section-desc">
+          با انواع روغن موتور و مشخصات هر محصول آشنا شوید.
+        </p>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" onclick="filterProducts('all',this)">
+          همه محصولات
+        </button>
+        <button class="filter" onclick="filterProducts('petrol',this)">
+          بنزینی
+        </button>
+        <button class="filter" onclick="filterProducts('diesel',this)">
+          دیزلی
+        </button>
+        <button class="filter" onclick="filterProducts('motor',this)">
+          موتورسیکلت
+        </button>
+      </div>
+
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <p class="sample-note">
+      تصاویر و مشخصات این محصولات مربوط به نسخه نمایشی سایت هستند.
+    </p>
+  </div>
+</section>
+
+<section class="content dealers" id="dealers">
+  <div class="container">
+
+    <div class="section-label">SALES NETWORK</div>
+    <h2>عاملان فروش گلدن تلنت</h2>
+    <p class="section-desc">
+      برای پیدا کردن مرکز فروش محصولات، استان یا شهر موردنظر خود را جست‌وجو کنید.
+    </p>
+
+    <div class="dealer-search">
+      <select id="province" aria-label="انتخاب استان"
+        onchange="renderDealers()">
+        <option value="">همه استان‌ها</option>
+        <option>تهران</option>
+        <option>اصفهان</option>
+        <option>خراسان رضوی</option>
+        <option>فارس</option>
+        <option>آذربایجان شرقی</option>
+        <option>البرز</option>
+      </select>
+
+      <input id="search"
+        placeholder="نام شهر یا عامل فروش..."
+        oninput="renderDealers()">
+
+      <button class="btn btn-gold" onclick="renderDealers()">
+        <svg class="icon"><use href="#pin"/></svg>
+        جست‌وجوی عامل فروش
+      </button>
+    </div>
+
+    <div class="dealer-grid" id="dealerGrid"></div>
+
+    <p class="sample-note">
+      اطلاعات عاملان فروش در این نسخه نمونه است.
+    </p>
+  </div>
+</section>
+
+<section class="content" id="contact">
+  <div class="container contact-grid">
+
+    <div>
+      <div class="section-label">CONTACT US</div>
+      <h2>با ما در ارتباط باشید</h2>
+      <p class="section-desc">
+        برای دریافت اطلاعات محصولات و همکاری با گلدن تلنت
+        با ما تماس بگیرید.
+      </p>
+
+      <div class="contact-list">
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg class="icon"><use href="#pin"/></svg>
+          </div>
+          <div>
+            <h4>آدرس دفتر مرکزی</h4>
+            <p>آدرس دفتر مرکزی شرکت در این قسمت درج می‌شود.</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg class="icon"><use href="#pin"/></svg>
+          </div>
+          <div>
+            <h4>آدرس کارخانه</h4>
+            <p>آدرس کارخانه و واحد تولید در این قسمت درج می‌شود.</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg class="icon"><use href="#phone"/></svg>
+          </div>
+          <div>
+            <h4>شماره تماس</h4>
+            <p dir="ltr">021 - XXXX XXXX</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg class="icon"><use href="#mail"/></svg>
+          </div>
+          <div>
+            <h4>پست الکترونیکی</h4>
+            <p dir="ltr">info@example.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg class="icon"><use href="#clock"/></svg>
+          </div>
+          <div>
+            <h4>ساعات پاسخگویی</h4>
+            <p>ساعات کاری شرکت در این قسمت درج می‌شود.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="map-placeholder">
+      <div class="map-box">
+        <svg class="icon"><use href="#pin"/></svg>
+        <strong>موقعیت شرکت گلدن تلنت</strong>
+        <p>محل قرارگیری نقشه و مسیریابی</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+
+      <a href="#home" class="brand">
+        <svg class="brand-logo"><use href="#gt-logo"/></svg>
+        <div>
+          <div class="brand-name">Golden<span>Talent</span></div>
+          <div class="brand-caption">MOTOR OIL</div>
+        </div>
+      </a>
+
+      <div class="footer-links">
+        <a href="#home">صفحه اصلی</a>
+        <a href="#products">محصولات</a>
+        <a href="#dealers">عاملان فروش</a>
+        <a href="#contact">ارتباط با ما</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      <span>تمامی حقوق این وب‌سایت متعلق به گلدن تلنت است.</span>
+      <span dir="ltr">© GoldenTalent Motor Oil</span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="productModal">
+  <button class="close-modal" aria-label="بستن"
+    onclick="document.getElementById('productModal').close()">×</button>
+  <div id="modalContent"></div>
+</dialog>
+
+<script>
+
+// اطلاعات نمونه محصولات
+// برای قرار دادن عکس واقعی، مقدار image را تغییر دهید.
+
+const products = [
+  {
+    id:1,
+    name:"روغن موتور گلدن تلنت",
+    en:"GOLDEN TALENT PREMIUM",
+    grade:"5W-30",
+    api:"API SP",
+    volume:"۴ لیتر",
+    type:"petrol",
+    category:"خودروهای بنزینی",
+    base:"تمام سنتتیک",
+    color:"#e7b84e",
+    image:""
+  },
+  {
+    id:2,
+    name:"روغن موتور گلدن تلنت",
+    en:"GOLDEN TALENT SUPER",
+    grade:"10W-40",
+    api:"API SN",
+    volume:"۴ لیتر",
+    type:"petrol",
+    category:"خودروهای بنزینی",
+    base:"نیمه سنتتیک",
+    color:"#bfc6d2",
+    image:""
+  },
+  {
+    id:3,
+    name:"روغن موتور گلدن تلنت",
+    en:"GOLDEN TALENT CLASSIC",
+    grade:"20W-50",
+    api:"API SL",
+    volume:"۴ لیتر",
+    type:"petrol",
+    category:"خودروهای بنزینی",
+    base:"مینرال",
+    color:"#b84c3c",
+    image:""
+  },
+  {
+    id:4,
+    name:"روغن موتور دیزلی",
+    en:"GOLDEN TALENT DIESEL",
+    grade:"15W-40",
+    api:"API CI-4",
+    volume:"۲۰ لیتر",
+    type:"diesel",
+    category:"خودروهای دیزلی",
+    base:"مینرال",
+    color:"#4c80b9",
+    image:""
+  },
+  {
+    id:5,
+    name:"روغن موتور دیزلی",
+    en:"GOLDEN TALENT HEAVY DUTY",
+    grade:"20W-50",
+    api:"API CH-4",
+    volume:"۲۰ لیتر",
+    type:"diesel",
+    category:"خودروهای دیزلی",
+    base:"مینرال",
+    color:"#51a095",
+    image:""
+  },
+  {
+    id:6,
+    name:"روغن موتور موتورسیکلت",
+    en:"GOLDEN TALENT MOTO 4T",
+    grade:"10W-40",
+    api:"API SL",
+    volume:"۱ لیتر",
+    type:"motor",
+    category:"موتورسیکلت",
+    base:"نیمه سنتتیک",
+    color:"#d57a30",
+    image:""
+  }
+];
+
+// تصویر گرافیکی موقت ظرف روغن موتور
+
+let bottleCounter = 0;
+
+function bottle(product){
+  if(product.image){
+    return `<img src="${product.image}"
+      alt="${product.name} ${product.grade}"
+      style="width:100%;max-height:100%;object-fit:contain">`;
+  }
+
+  const uid = "bottle" + (++bottleCounter);
+  const c = product.color;
+
+  return `
+  <svg viewBox="0 0 360 440"
+    xmlns="http://www.w3.org/2000/svg"
+    role="img" aria-label="تصویر نمونه روغن موتور ${product.grade}">
+
+    <defs>
+      <linearGradient id="${uid}body" x1="0" x2="1">
+        <stop stop-color="#151719"/>
+        <stop offset=".08" stop-color="#4d5155"/>
+        <stop offset=".17" stop-color="#32363a"/>
+        <stop offset=".45" stop-color="#24272b"/>
+        <stop offset=".8" stop-color="#1a1c20"/>
+        <stop offset=".94" stop-color="#393c3f"/>
+        <stop offset="1" stop-color="#101214"/>
+      </linearGradient>
+
+      <linearGradient id="${uid}cap">
+        <stop stop-color="#6e5126"/>
+        <stop offset=".3" stop-color="${c}"/>
+        <stop offset=".5" stop-color="#fff1bd"/>
+        <stop offset=".7" stop-color="${c}"/>
+        <stop offset="1" stop-color="#634822"/>
+      </linearGradient>
+
+      <linearGradient id="${uid}label" x1=".1" y1="0" x2=".9" y2="1">
+        <stop stop-color="#303338"/>
+        <stop offset=".6" stop-color="#101114"/>
+        <stop offset="1" stop-color="#232629"/>
+      </linearGradient>
+
+      <linearGradient id="${uid}shine">
+        <stop stop-color="#fff" stop-opacity=".18"/>
+        <stop offset=".3" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+      </linearGradient>
+
+      <clipPath id="${uid}clip">
+        <rect x="60" y="160" width="241" height="221" rx="14"/>
+      </clipPath>
+    </defs>
+
+    <ellipse cx="178" cy="415" rx="136" ry="10"
+      fill="#000" opacity=".2"/>
+
+    <rect x="66" y="42" width="85" height="36"
+      rx="6" fill="#24272a"/>
+
+    <rect x="61" y="19" width="95" height="37"
+      rx="7" fill="url(#${uid}cap)"/>
+
+    ${Array.from({length:20},(_,i)=>
+      `<path d="M${65+i*4.5} 23v28"
+        stroke="#000" opacity=".18" stroke-width="1.6"/>`
+    ).join("")}
+
+    <rect x="64" y="54" width="90" height="6"
+      rx="2" fill="${c}"/>
+
+    <path fill="url(#${uid}body)"
+      fill-rule="evenodd" stroke="#62666a" stroke-width="1"
+      d="
+      M65 65
+      Q50 68 45 88
+      L27 153
+      Q23 170 23 197
+      L23 384
+      Q23 412 48 412
+      H310
+      Q335 412 335 387
+      V121
+      Q335 70 295 55
+      L228 36
+      Q204 30 188 47
+      L153 81
+      L141 65 Z
+
+      M185 103
+      L212 72
+      Q218 64 232 68
+      L283 83
+      Q301 88 301 105
+      V129
+      Q301 139 288 139
+      H199
+      Q174 136 185 103 Z
+      "/>
+
+    <path d="M186 100L211 71Q220 60 235 66L285 81
+      Q305 87 305 106V130"
+      fill="none" stroke="#fff" opacity=".2" stroke-width="4"/>
+
+    <path d="M47 153L67 88Q71 79 82 79H136"
+      fill="none" stroke="#fff" opacity=".18" stroke-width="5"/>
+
+    <path d="M38 170V382Q38 397 51 397H298"
+      fill="none" stroke="#fff" opacity=".1" stroke-width="3"/>
+
+    <path d="M310 155V385" fill="none"
+      stroke="#090a0b" opacity=".8" stroke-width="7"/>
+
+    ${Array.from({length:6},(_,i)=>
+      `<path d="M55 ${177+i*33}H39"
+        stroke="#92979b" opacity=".3"
+        stroke-width="4" stroke-linecap="round"/>`
+    ).join("")}
+
+    <rect x="60" y="160" width="241" height="221" rx="14"
+      fill="url(#${uid}label)" stroke="#ffffff35"/>
+
+    <g clip-path="url(#${uid}clip)">
+      <path d="M44 313Q183 300 323 167"
+        fill="none" stroke="${c}" stroke-width="2" opacity=".65"/>
+      <path d="M45 326Q191 307 323 184"
+        fill="none" stroke="${c}" stroke-width="9" opacity=".75"/>
+      <path d="M45 336Q191 317 323 194"
+        fill="none" stroke="${c}" stroke-width="2"/>
+      <path d="M43 360Q180 345 321 217V397H43Z"
+        fill="${c}" opacity=".13"/>
+
+      <path d="M47 364Q165 354 325 237V390H47Z"
+        fill="#111315"/>
+
+      <rect x="60" y="160" width="241" height="221"
+        fill="url(#${uid}shine)"/>
+    </g>
+
+    <svg x="140" y="177" width="81" height="55"
+      viewBox="0 0 546 378" color="${c}">
+      <use href="#gt-logo"/>
+    </svg>
+
+    <text x="180" y="252"
+      fill="#fff" font-family="Arial"
+      text-anchor="middle" font-size="25"
+      font-weight="900" letter-spacing="-1">
+      Golden<tspan fill="${c}">Talent</tspan>
+    </text>
+
+    <text x="180" y="267"
+      text-anchor="middle" fill="#ccc"
+      font-family="Arial" font-size="8"
+      letter-spacing="4">MOTOR OIL</text>
+
+    <text x="180" y="322" text-anchor="middle"
+      fill="#fff" font-family="Arial"
+      font-weight="900" font-style="italic"
+      font-size="39">${product.grade}</text>
+
+    <text x="180" y="344" text-anchor="middle"
+      fill="${c}" font-family="Arial"
+      font-size="14" font-weight="bold">${product.api}</text>
+
+    <path d="M89 356H272"
+      stroke="${c}" stroke-width="1" opacity=".7"/>
+
+    <text x="180" y="371" text-anchor="middle"
+      fill="#ddd" font-family="Arial"
+      font-size="8" letter-spacing="2">GOLDEN TALENT</text>
+
+    <path d="M60 389H301" stroke="#000"
+      opacity=".6" stroke-width="5" stroke-linecap="round"/>
+
+  </svg>`;
+}
+
+function showSlide(index){
+  const p = products[index];
+
+  document.getElementById("heroBottle").innerHTML = bottle(p);
+  document.getElementById("heroGrade").textContent = p.grade;
+  document.getElementById("currentSlide").textContent =
+    String(index+1).padStart(2,"0");
+
+  document.querySelectorAll(".slider-dot").forEach((dot,i)=>{
+    dot.classList.toggle("selected",i===index);
+  });
+}
+
+function renderProducts(type="all"){
+  const list = products.filter(p=>type==="all" || p.type===type);
+
+  document.getElementById("productGrid").innerHTML =
+    list.map(p=>`
+      <article class="product-card">
+        <div class="product-image">
+          <span class="product-tag">${p.category}</span>
+          ${bottle(p)}
+        </div>
+
+        <div class="product-info">
+          <h3>${p.name} <bdi>${p.grade}</bdi></h3>
+          <div class="product-en">${p.en}</div>
+
+          <div class="specs">
+            <span dir="ltr">${p.api}</span>
+            <span>${p.volume}</span>
+            <span>${p.base}</span>
+          </div>
+
+          <button class="details-btn"
+            onclick="openProduct(${p.id})">
+            مشاهده مشخصات محصول
+            <svg class="icon"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </article>
+    `).join("");
+}
+
+function filterProducts(type,button){
+  document.querySelectorAll(".filter").forEach(el=>{
+    el.classList.remove("active");
+  });
+  button.classList.add("active");
+  renderProducts(type);
+}
+
+function openProduct(id){
+  const p=products.find(item=>item.id===id);
+
+  document.getElementById("modalContent").innerHTML=`
+    <div class="modal-image">${bottle(p)}</div>
+    <h3>${p.name} <bdi>${p.grade}</bdi></h3>
+    <div class="product-en">${p.en}</div>
+
+    <div class="modal-spec">
+      <span>درجه گرانروی</span>
+      <strong dir="ltr">${p.grade}</strong>
+    </div>
+    <div class="modal-spec">
+      <span>سطح کیفی</span>
+      <strong dir="ltr">${p.api}</strong>
+    </div>
+    <div class="modal-spec">
+      <span>حجم بسته‌بندی</span>
+      <strong>${p.volume}</strong>
+    </div>
+    <div class="modal-spec">
+      <span>نوع روغن پایه</span>
+      <strong>${p.base}</strong>
+    </div>
+    <div class="modal-spec">
+      <span>کاربرد</span>
+      <strong>${p.category}</strong>
+    </div>
+
+    <p class="sample-note">
+      مشخصات نمونه است. برای انتخاب روغن مناسب، دفترچه راهنمای خودرو را بررسی کنید.
+    </p>
+
+    <a href="#dealers" class="btn btn-gold"
+      onclick="document.getElementById('productModal').close()">
+      یافتن عامل فروش
+      <svg class="icon"><use href="#pin"/></svg>
+    </a>
+  `;
+
+  document.getElementById("productModal").showModal();
+}
+
+// اطلاعات نمونه عاملان فروش
+
+const dealers=[
+  {
+    province:"تهران",
+    city:"تهران",
+    name:"عامل فروش نمونه تهران",
+    address:"آدرس مرکز فروش تهران",
+    phone:"021 - XXXX XXXX"
+  },
+  {
+    province:"اصفهان",
+    city:"اصفهان",
+    name:"عامل فروش نمونه اصفهان",
+    address:"آدرس مرکز فروش اصفهان",
+    phone:"031 - XXXX XXXX"
+  },
+  {
+    province:"خراسان رضوی",
+    city:"مشهد",
+    name:"عامل فروش نمونه مشهد",
+    address:"آدرس مرکز فروش مشهد",
+    phone:"051 - XXXX XXXX"
+  },
+  {
+    province:"فارس",
+    city:"شیراز",
+    name:"عامل فروش نمونه شیراز",
+    address:"آدرس مرکز فروش شیراز",
+    phone:"071 - XXXX XXXX"
+  },
+  {
+    province:"آذربایجان شرقی",
+    city:"تبریز",
+    name:"عامل فروش نمونه تبریز",
+    address:"آدرس مرکز فروش تبریز",
+    phone:"041 - XXXX XXXX"
+  },
+  {
+    province:"البرز",
+    city:"کرج",
+    name:"عامل فروش نمونه کرج",
+    address:"آدرس مرکز فروش کرج",
+    phone:"026 - XXXX XXXX"
+  }
+];
+
+function renderDealers(){
+  const province=document.getElementById("province").value;
+  const query=document.getElementById("search").value.trim();
+
+  const list=dealers.filter(d=>
+    (!province || d.province===province) &&
+    (!query || [d.city,d.name,d.province,d.address]
+      .some(value=>value.includes(query)))
+  );
+
+  document.getElementById("dealerGrid").innerHTML=
+    list.length ? list.map(d=>`
+      <article class="dealer-card">
+        <div class="location">
+          <svg class="icon"><use href="#pin"/></svg>
+          ${d.province}، ${d.city}
+        </div>
+        <h3>${d.name}</h3>
+        <p>${d.address}</p>
+
+        <div class="dealer-phone">
+          <svg class="icon"><use href="#phone"/></svg>
+          <span dir="ltr">${d.phone}</span>
+        </div>
+      </article>
+    `).join("") :
+    `<p>عامل فروشی با این مشخصات پیدا نشد.</p>`;
+}
+
+// منوی موبایل
+
+document.querySelectorAll("nav a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    document.getElementById("nav").classList.remove("open");
+  });
+});
+
+// مشخص کردن بخش فعال سایت در منو
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      document.querySelectorAll("nav a").forEach(link=>{
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href")==="#"+entry.target.id
+        );
+      });
+    }
+  });
+},{rootMargin:"-20% 0px -60% 0px"});
+
+document.querySelectorAll("main section[id]").forEach(section=>{
+  observer.observe(section);
+});
+
+showSlide(0);
+renderProducts();
+renderDealers();
+
+</script>
+</body>
+</html>
